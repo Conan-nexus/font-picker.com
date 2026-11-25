@@ -628,7 +628,7 @@ function spongebobCase(text) {
 }
 
 function generateAllStyles(text) {
-  const results = [,
+  const results = [
   {
     name: 'Sans-Serif',
     styleKey: 'sans',
