@@ -760,9 +760,10 @@ function initFontGenerator() {
   const copyAllBtn = document.getElementById('copy-all-btn');
   const charCount = document.getElementById('char-count');
 
-  if (!input) return;
+  if (!input) { console.error("text-input NOT FOUND!"); return; }
 
   function update() {
+    console.log("update called, value:", input.value);
     const text = input.value;
     if (charCount) {
       charCount.textContent = `${text.length} ${t('chars')}`;
