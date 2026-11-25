@@ -598,7 +598,17 @@ const STYLES_CONFIG = [
     styleKey: 'bubble_style',
     map: buildMapFromArrays(BUBBLE_LOWER, BUBBLE_UPPER, BUBBLE_DIGIT)
   }
-];
+,
+  {
+    id: 'sans',
+    styleKey: 'sans',
+    map: buildMapFromArrays(range(0x1D5A0, 26), range(0x1D5BA, 26), BASE_DIGIT.split(''))
+  },
+  {
+    id: 'wide',
+    styleKey: 'wide',
+    map: buildMapFromArrays(range(0xFF41, 26), range(0xFF21, 26), range(0xFF10, 10).map(n => String.fromCodePoint(n)))
+  }];
 
 // ---- Conversion Functions ----
 
@@ -628,18 +638,7 @@ function spongebobCase(text) {
 }
 
 function generateAllStyles(text) {
-  const results = [
-  {
-    name: 'Sans-Serif',
-    styleKey: 'sans',
-    map: buildMapFromArrays(range(0x1D5A0, 26), range(0x1D5BA, 26), BASE_DIGIT.split(''))
-  },
-  {
-    name: 'Wide Text',
-    styleKey: 'wide',
-    map: buildMapFromArrays(range(0xFF41, 26), range(0xFF21, 26), range(0xFF10, 10).map(n => String.fromCodePoint(n)))
-  },
-];
+  const results = [];
   for (const style of STYLES_CONFIG) {
     let converted;
     if (style.id === 'spongebob') {

@@ -32,6 +32,8 @@ const TRANSLATIONS = {
       spongebob: "SpongeBob",
       bubble_style: "Bubble Style",
       sans: "Sans-Serif",
+      wide: "Wide Text",
+      sans: "Sans-Serif",
       wide: "Wide Text"
     },
     footer_tools: "Tools",
@@ -75,6 +77,8 @@ const TRANSLATIONS = {
       small_caps: "Petites Majuscules",
       spongebob: "SpongeBob",
       bubble_style: "Style Bulle",
+      sans: "Sans-Serif",
+      wide: "Texte Large",
       sans: "Sans-Serif",
       wide: "Texte Large"
     },
