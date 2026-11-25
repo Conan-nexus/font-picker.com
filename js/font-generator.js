@@ -607,7 +607,7 @@ const STYLES_CONFIG = [
   {
     id: 'wide',
     styleKey: 'wide',
-    map: buildMapFromArrays(range(0xFF41, 26), range(0xFF21, 26), range(0xFF10, 10).map(n => String.fromCodePoint(n)))
+    map: buildMapFromArrays(range(0xFF41, 26), range(0xFF21, 26), range(0xFF10, 10))
   }];
 
 // ---- Conversion Functions ----
@@ -760,10 +760,8 @@ function initFontGenerator() {
   const copyAllBtn = document.getElementById('copy-all-btn');
   const charCount = document.getElementById('char-count');
 
-  if (!input) { console.error("text-input NOT FOUND!"); return; }
 
   function update() {
-    console.log("update called, value:", input.value);
     const text = input.value;
     if (charCount) {
       charCount.textContent = `${text.length} ${t('chars')}`;
