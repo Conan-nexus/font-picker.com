@@ -33,8 +33,14 @@ const TRANSLATIONS = {
       bubble_style: "Bubble Style",
       sans: "Sans-Serif",
       wide: "Wide Text",
+      bold_italic: "Bold Italic",
+      sans_bold_italic: "Sans Bold Italic",
+      script_bold: "Bold Script",
       sans: "Sans-Serif",
-      wide: "Wide Text"
+      wide: "Wide Text",
+      bold_italic: "Bold Italic",
+      sans_bold_italic: "Sans Bold Italic",
+      script_bold: "Bold Script"
     },
     footer_tools: "Tools",
     footer_legal: "Legal",
@@ -79,8 +85,14 @@ const TRANSLATIONS = {
       bubble_style: "Style Bulle",
       sans: "Sans-Serif",
       wide: "Texte Large",
+      bold_italic: "Italique Gras",
+      sans_bold_italic: "Sans Italique Gras",
+      script_bold: "Script Gras",
       sans: "Sans-Serif",
-      wide: "Texte Large"
+      wide: "Texte Large",
+      bold_italic: "Italique Gras",
+      sans_bold_italic: "Sans Italique Gras",
+      script_bold: "Script Gras"
     },
     footer_tools: "Outils",
     footer_legal: "L\u00e9gal",

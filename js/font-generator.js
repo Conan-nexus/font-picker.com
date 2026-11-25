@@ -608,6 +608,21 @@ const STYLES_CONFIG = [
     id: 'wide',
     styleKey: 'wide',
     map: buildMapFromArrays(range(0xFF41, 26), range(0xFF21, 26), range(0xFF10, 10))
+  },
+  {
+    id: 'bold-italic',
+    styleKey: 'bold_italic',
+    map: buildMapFromArrays(range(0x1D482, 26), range(0x1D468, 26), range(0x1D7CE, 10))
+  },
+  {
+    id: 'sans-bold-italic',
+    styleKey: 'sans_bold_italic',
+    map: buildMapFromArrays(range(0x1D656, 26), range(0x1D63C, 26), BASE_DIGIT.split(''))
+  },
+  {
+    id: 'script-bold',
+    styleKey: 'script_bold',
+    map: buildMapFromArrays(range(0x1D4EA, 26), range(0x1D4D0, 26), BASE_DIGIT.split(''))
   }];
 
 // ---- Conversion Functions ----
