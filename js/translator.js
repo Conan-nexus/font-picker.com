@@ -35,11 +35,6 @@ const TRANSLATIONS = {
       wide: "Wide Text",
       bold_italic: "Bold Italic",
       sans_bold_italic: "Sans Bold Italic",
-      script_bold: "Bold Script",
-      sans: "Sans-Serif",
-      wide: "Wide Text",
-      bold_italic: "Bold Italic",
-      sans_bold_italic: "Sans Bold Italic",
       script_bold: "Bold Script"
     },
     footer_tools: "Tools",
@@ -53,7 +48,29 @@ const TRANSLATIONS = {
     privacy_title: "Privacy Policy",
     terms_title: "Terms of Service",
     click_to_copy: "Click to copy",
-    chars: "characters"
+    chars: "characters",
+    // HowTo section
+    howto_title: "How to Use Font Picker",
+    howto_desc: "Follow these simple steps to create fancy text for your social media profiles, messages, and more.",
+    howto_step1: "Type any word or phrase you want to transform into the text input box at the top of the page.",
+    howto_step2: "Scroll through dozens of automatically generated fancy font styles — cursive, bold, italic, bubble, fraktur, and more.",
+    howto_step3: "Click on any style to instantly copy it to your clipboard. A confirmation message will appear.",
+    howto_step4: "Paste your fancy text on Instagram, TikTok, Twitter, Discord, or any app that supports Unicode characters.",
+    howto_guide_link: "\uD83D\uDCCE Full guide:",
+    // FAQ section
+    faq_title: "Frequently Asked Questions",
+    faq_q1: "How do I use Font Picker?",
+    faq_a1: "Simply type your text, browse the generated styles below, and click any style to copy it. Paste anywhere!",
+    faq_q2: "Do I need to install any fonts?",
+    faq_a2: "No! All styles are generated using Unicode characters. They work on any device without installing anything.",
+    faq_q3: "Can I use these fonts on Instagram or TikTok?",
+    faq_a3: "Yes! Unicode fonts work on Instagram, TikTok, Twitter, WhatsApp, Facebook, and most platforms.",
+    faq_q4: "Is there a character limit?",
+    faq_a4: "No limit. Convert any amount of text into all available fancy font styles instantly.",
+    // Navigation
+    guide_link: "Guide",
+    lang_en: "EN",
+    lang_fr: "FR"
   },
   fr: {
     site_title: "Font Picker \u2014 G\u00e9n\u00e9rateur de polices fantaisie \u2728",
@@ -87,11 +104,6 @@ const TRANSLATIONS = {
       wide: "Texte Large",
       bold_italic: "Italique Gras",
       sans_bold_italic: "Sans Italique Gras",
-      script_bold: "Script Gras",
-      sans: "Sans-Serif",
-      wide: "Texte Large",
-      bold_italic: "Italique Gras",
-      sans_bold_italic: "Sans Italique Gras",
       script_bold: "Script Gras"
     },
     footer_tools: "Outils",
@@ -105,7 +117,29 @@ const TRANSLATIONS = {
     privacy_title: "Politique de Confidentialit\u00e9",
     terms_title: "Conditions d'Utilisation",
     click_to_copy: "Cliquez pour copier",
-    chars: "caract\u00e8res"
+    chars: "caract\u00e8res",
+    // HowTo section
+    howto_title: "Comment utiliser Font Picker",
+    howto_desc: "Suivez ces \u00e9tapes simples pour cr\u00e9er du texte fantaisie pour vos profils r\u00e9seaux sociaux, messages, et plus.",
+    howto_step1: "Tapez un mot ou une phrase dans la zone de texte en haut de la page.",
+    howto_step2: "Parcourez les dizaines de styles automatiquement g\u00e9n\u00e9r\u00e9s : cursif, gras, italique, bulle, fraktur, et plus.",
+    howto_step3: "Cliquez sur un style pour le copier instantan\u00e9ment dans le presse-papier.",
+    howto_step4: "Collez votre texte fantaisie sur Instagram, TikTok, Twitter, Discord ou toute autre appli.",
+    howto_guide_link: "\uD83D\uDCCE Guide complet :",
+    // FAQ section
+    faq_title: "Questions Fr\u00e9quentes",
+    faq_q1: "Comment utiliser Font Picker ?",
+    faq_a1: "Tapez votre texte, parcourez les styles ci-dessous, et cliquez sur un style pour le copier. Collez-le partout !",
+    faq_q2: "Dois-je installer des polices ?",
+    faq_a2: "Non ! Tous les styles utilisent des caract\u00e8res Unicode. Ils fonctionnent sur tous les appareils sans installation.",
+    faq_q3: "Puis-je utiliser ces polices sur Instagram ou TikTok ?",
+    faq_a3: "Oui ! Les polices Unicode fonctionnent sur Instagram, TikTok, Twitter, WhatsApp, Facebook et la plupart des plateformes.",
+    faq_q4: "Y a-t-il une limite de caract\u00e8res ?",
+    faq_a4: "Aucune limite. Convertissez autant de texte que vous voulez en tous les styles disponibles instantan\u00e9ment.",
+    // Navigation
+    guide_link: "Guide",
+    lang_en: "EN",
+    lang_fr: "FR"
   }
 };
 
