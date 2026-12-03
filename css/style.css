@@ -855,9 +855,9 @@ footer .legal-links a:hover {
 }
 
 .logo .logo-img {
-  width: 28px;
-  height: 28px;
-  border-radius: 4px;
-  max-width: 28px;
-  max-height: 28px;
+  width: 24px;
+  height: 24px;
+  border-radius: 3px;
+  max-width: 24px;
+  max-height: 24px;
 }
