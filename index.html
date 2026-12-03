@@ -86,10 +86,12 @@
       <label for="textInput" data-i18n="input_label">Type your text here —</label>
       <div class="input-row">
         <input type="text" id="text-input" data-i18n-placeholder="input_placeholder" placeholder="Type something cool..." autofocus />
-        <button id="clear-btn" data-i18n="clear_btn">✖ Clear</button>
-        <button id="copy-all-btn" data-i18n="copy_all_btn">📋 Copy All</button>
-      <p id="char-count" class="char-count"></p>
+        <div class="input-actions">
+          <button id="clear-btn" class="btn btn-secondary" data-i18n="clear_btn">✖ Clear</button>
+          <button id="copy-all-btn" class="btn btn-primary" data-i18n="copy_all_btn">📋 Copy All</button>
+        </div>
       </div>
+      <p id="char-count" class="char-count"></p>
     </div>
     <div id="font-grid" class="font-grid">
       <p class="no-text" data-i18n="no_text">Type something above to see styles...</p>
