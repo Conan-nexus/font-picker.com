@@ -12,7 +12,3 @@ Browse 1,900+ Google Fonts with live preview and fancy text generator.
 - Copy and paste on Instagram, TikTok, and anywhere
 
 Built with vanilla HTML/CSS/JS — everything runs client-side.
-
-## Product Hunt
-
-🚀 [View on Product Hunt](https://www.producthunt.com/)
