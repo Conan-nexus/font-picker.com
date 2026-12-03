@@ -853,3 +853,11 @@ footer .legal-links a:hover {
     padding: 0.3rem 0.7rem;
   }
 }
+
+.logo .logo-img {
+  width: 28px;
+  height: 28px;
+  border-radius: 4px;
+  max-width: 28px;
+  max-height: 28px;
+}
