@@ -569,3 +569,287 @@ footer .legal-links a:hover {
   color: #fff;
   text-decoration: underline;
 }
+/* BIG SURF — we are deliberately below 572 */
+
+/* ============================================================
+   Google Fonts Browser — styles
+   ============================================================ */
+
+/* --- Section --- */
+.font-browser-section {
+  max-width: 1100px;
+  margin: 2rem auto;
+  padding: 0 1.5rem;
+}
+
+.font-browser-heading {
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: var(--text);
+  margin-bottom: 0.4rem;
+  text-align: center;
+}
+
+.font-browser-desc {
+  text-align: center;
+  color: var(--text-light);
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+/* --- Controls --- */
+.font-browser-controls {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.25rem 1.5rem;
+  box-shadow: var(--shadow);
+  margin-bottom: 1.5rem;
+}
+
+.font-browser-search {
+  width: 100%;
+  padding: 0.85rem 1.1rem;
+  border: 2px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-size: 1rem;
+  font-family: var(--font);
+  outline: none;
+  color: var(--text);
+  background: var(--bg);
+  transition: border-color 0.2s, box-shadow 0.2s;
+  margin-bottom: 1rem;
+}
+
+.font-browser-search:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+/* --- Category filter buttons --- */
+.font-browser-categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: 1rem;
+}
+
+.font-category-btn {
+  padding: 0.4rem 0.9rem;
+  border: 1px solid var(--border);
+  background: var(--white);
+  color: var(--text);
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 0.82rem;
+  font-weight: 500;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.font-category-btn:hover {
+  background: #f1f5f9;
+  border-color: #cbd5e1;
+}
+
+.font-category-btn.active {
+  background: var(--primary);
+  color: var(--white);
+  border-color: var(--primary);
+}
+
+/* --- Preview text row --- */
+.font-browser-preview-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.font-browser-preview-row label {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--text);
+  white-space: nowrap;
+}
+
+.font-browser-preview {
+  flex: 1;
+  min-width: 180px;
+  padding: 0.65rem 1rem;
+  border: 2px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-size: 0.95rem;
+  font-family: var(--font);
+  outline: none;
+  color: var(--text);
+  background: var(--bg);
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.font-browser-preview:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+/* --- Results grid --- */
+.font-browser-results {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .font-browser-results {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .font-browser-results {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* --- Font card (within browser) --- */
+.font-browser-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1rem 1.2rem;
+  box-shadow: var(--shadow);
+  transition: all 0.2s;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  min-height: 100px;
+}
+
+.font-browser-card:hover {
+  border-color: var(--primary);
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-2px);
+}
+
+.font-browser-card:active {
+  transform: translateY(0);
+}
+
+.font-browser-card .font-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.font-browser-card .font-name {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--text);
+  word-break: break-word;
+}
+
+/* --- Category badges --- */
+.font-category-badge {
+  font-size: 0.65rem;
+  font-weight: 600;
+  padding: 0.15rem 0.55rem;
+  border-radius: 4px;
+  white-space: nowrap;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.category-sans_serif {
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.category-serif {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.category-display {
+  background: #e0e7ff;
+  color: #3730a3;
+}
+
+.category-handwriting {
+  background: #fce7f3;
+  color: #9d174d;
+}
+
+.category-monospace {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+/* --- Preview text in cards --- */
+.font-browser-card .font-card-preview {
+  font-size: 1.1rem;
+  line-height: 1.4;
+  word-break: break-word;
+  min-height: 1.5em;
+  color: var(--text);
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* --- Loading / Empty states --- */
+.font-browser-loading,
+.font-browser-error {
+  grid-column: 1 / -1;
+  text-align: center;
+  color: var(--text-light);
+  padding: 3rem 1rem;
+  font-size: 1rem;
+}
+
+.font-browser-error {
+  color: #dc2626;
+}
+
+/* --- Load more button --- */
+.font-browser-load-more {
+  margin: 0 auto;
+  display: block;
+}
+
+/* --- Toast for font browser (share the .toast base) --- */
+.font-toast {
+  z-index: 1001;
+}
+
+/* --- Separator heading between font browser and fancy text --- */
+.font-browser-separator {
+  /* Most styles set inline via JS, but we add spacing here */
+  margin: 0 1.5rem;
+}
+
+@media (max-width: 480px) {
+  .font-browser-results {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.7rem;
+  }
+  .font-browser-card {
+    padding: 0.75rem;
+    min-height: 80px;
+  }
+  .font-browser-card .font-card-preview {
+    font-size: 0.95rem;
+  }
+  .font-browser-controls {
+    padding: 1rem;
+  }
+  .font-browser-categories {
+    gap: 0.3rem;
+  }
+  .font-category-btn {
+    font-size: 0.75rem;
+    padding: 0.3rem 0.7rem;
+  }
+}
