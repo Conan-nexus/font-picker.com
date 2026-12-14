@@ -4,9 +4,9 @@
 
 const TRANSLATIONS = {
   en: {
-    site_title: "Font Picker — \uD835\uDD98\uD835\uDDD0\uD835\uDDC8\uD835\uDDC9 \uD835\uDD8C\uD835\uDDD4\uD835\uDDC1\uD835\uDDC9 \uD835\uDD93\uD835\uDDC8\uD835\uDDC9\uD835\uDDCA\uD835\uDDC0\uD835\uDDC6\uD835\uDDB0 \uD835\uDDC7\uD835\uDDB0",
-    h1: "Font Picker \u2014 Fancy Text Generator",
-    sub_title: "Free online font picker and generator. Convert your text into cool fancy fonts, cursive, bold, and more styles. Copy and paste on Instagram, TikTok, and anywhere.",
+    site_title: "Font Picker — Free Online Font Picker & Fancy Text Generator",
+    h1: "Font Picker — Free Online Font Picker & Fancy Text Generator",
+    sub_title: "Free online font picker: browse, preview, and copy cool fancy text fonts. Convert any text into cursive, bold, fraktur, and more styles for Instagram, TikTok, and anywhere.",
     input_label: "Type your text here \u2014",
     input_placeholder: "Type something cool...",
     clear_btn: "\u2716 Clear",
@@ -73,9 +73,9 @@ const TRANSLATIONS = {
     lang_fr: "FR"
   },
   fr: {
-    site_title: "Font Picker \u2014 G\u00e9n\u00e9rateur de polices fantaisie \u2728",
-    h1: "Font Picker \u2014 G\u00e9n\u00e9rateur de Texte Fantaisie",
-    sub_title: "G\u00e9n\u00e9rateur de polices en ligne gratuit. Convertissez votre texte en polices cool, cursives, grasses et plus encore. Copiez-collez sur Instagram, TikTok et partout.",
+    site_title: "Font Picker — Générateur de polices fantaisie gratuit en ligne ✨",
+    h1: "Font Picker — Générateur de polices fantaisie gratuit en ligne",
+    sub_title: "Générateur de polices en ligne gratuit : parcourez, prévisualisez et copiez des textes fantaisie. Convertissez votre texte en cursif, gras, fraktur et plus. Copiez-collez sur Instagram, TikTok et partout.",
     input_label: "Tapez votre texte ici \u2014",
     input_placeholder: "\u00c9crivez quelque chose de cool...",
     clear_btn: "\u2716 Effacer",
