@@ -18,4 +18,11 @@
   <url><loc>https://font-picker.com/legal/privacy</loc><priority>0.3</priority></url>
   <url><loc>https://font-picker.com/legal/terms</loc><priority>0.3</priority></url>
   <url><loc>https://font-picker.com/legal/mentions-legales</loc><priority>0.3</priority></url>
+  <url><loc>https://font-picker.com/blog/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://font-picker.com/blog/blog-en-1</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://font-picker.com/blog/blog-en-2</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://font-picker.com/blog/blog-en-3</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://font-picker.com/blog/blog-fr-1</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://font-picker.com/blog/blog-fr-2</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://font-picker.com/blog/blog-fr-3</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
 </urlset>

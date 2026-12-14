@@ -69,6 +69,9 @@ const TRANSLATIONS = {
     faq_a4: "No limit. Convert any amount of text into all available fancy font styles instantly.",
     // Navigation
     guide_link: "Guide",
+    blog_link: "Blog",
+    blog_title: "Font Picker Blog",
+    blog_subtitle: "Tips, guides, and tutorials about fancy fonts, Unicode text styles, and social media growth.",
     lang_en: "EN",
     lang_fr: "FR"
   },
@@ -138,6 +141,9 @@ const TRANSLATIONS = {
     faq_a4: "Aucune limite. Convertissez autant de texte que vous voulez en tous les styles disponibles instantan\u00e9ment.",
     // Navigation
     guide_link: "Guide",
+    blog_link: "Blog",
+    blog_title: "Blog Font Picker",
+    blog_subtitle: "Astuces, guides et tutoriels sur les polices fantaisie, les styles de texte Unicode et la croissance sur les réseaux sociaux.",
     lang_en: "EN",
     lang_fr: "FR"
   }
