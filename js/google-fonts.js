@@ -212,7 +212,7 @@ async function renderCards() {
     `;
 
     card.addEventListener('click', async () => {
-      const textToCopy = font.family;
+      const textToCopy = state.previewText || '';
       if (!textToCopy) return;
       try {
         await navigator.clipboard.writeText(textToCopy);
