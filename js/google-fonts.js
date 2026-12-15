@@ -212,11 +212,11 @@ async function renderCards() {
     `;
 
     card.addEventListener('click', async () => {
-      const textToCopy = state.previewText || '';
+      const textToCopy = font.family;
       if (!textToCopy) return;
       try {
         await navigator.clipboard.writeText(textToCopy);
-        showToast(`"${textToCopy}" ${t('font_name_copied')}`);
+        showToast(t('font_name_copied'));
       } catch {
         // Fallback
         const ta = document.createElement('textarea');
@@ -227,7 +227,7 @@ async function renderCards() {
         ta.select();
         document.execCommand('copy');
         document.body.removeChild(ta);
-        showToast(`"${textToCopy}" ${t('font_name_copied')}`);
+        showToast(t('font_name_copied'));
       }
     });
 
