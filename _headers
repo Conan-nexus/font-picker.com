@@ -1,0 +1,5 @@
+# Fix content-type for all HTML pages
+/guide/*
+  Content-Type: text/html
+/blog/*
+  Content-Type: text/html

@@ -5,3 +5,12 @@
 # Clean URLs for guide pages
 /guide/ /guide/index.html 200
 /guide/fr /guide/fr.html 200
+
+# Clean URLs for blog pages
+/blog/ /blog/index.html 200
+/blog/blog-en-1 /blog/blog-en-1.html 200
+/blog/blog-en-2 /blog/blog-en-2.html 200
+/blog/blog-en-3 /blog/blog-en-3.html 200
+/blog/blog-fr-1 /blog/blog-fr-1.html 200
+/blog/blog-fr-2 /blog/blog-fr-2.html 200
+/blog/blog-fr-3 /blog/blog-fr-3.html 200
