@@ -23,7 +23,7 @@
     category_monospace: 'Monospace',
     load_more: 'Show more fonts',
     no_fonts_found: 'No fonts found matching your search.',
-    copy_font_name: 'Click to copy font name',
+    copy_font_name: 'Click to preview and copy your text in this font',
     font_name_copied: 'Copied!',
     separator_title: '— Fancy Text Styles —'
   };
@@ -46,7 +46,7 @@
   TRANSLATIONS.fr.category_monospace = 'Monospace';
   TRANSLATIONS.fr.load_more = 'Afficher plus de polices';
   TRANSLATIONS.fr.no_fonts_found = 'Aucune police trouvée.';
-  TRANSLATIONS.fr.copy_font_name = 'Cliquez pour copier le nom de la police';
+  TRANSLATIONS.fr.copy_font_name = 'Cliquez pour prévisualiser et copier votre texte dans cette police';
   TRANSLATIONS.fr.font_name_copied = 'Copié !';
   TRANSLATIONS.fr.separator_title = '— Styles de texte fantaisie —';
 })();
@@ -212,20 +212,22 @@ async function renderCards() {
     `;
 
     card.addEventListener('click', async () => {
+      const textToCopy = state.previewText || '';
+      if (!textToCopy) return;
       try {
-        await navigator.clipboard.writeText(font.family);
-        showToast(`${t('font_name_copied')} — ${font.family}`);
+        await navigator.clipboard.writeText(textToCopy);
+        showToast(`"${textToCopy}" ${t('font_name_copied')}`);
       } catch {
         // Fallback
         const ta = document.createElement('textarea');
-        ta.value = font.family;
+        ta.value = textToCopy;
         ta.style.position = 'fixed';
         ta.style.opacity = '0';
         document.body.appendChild(ta);
         ta.select();
         document.execCommand('copy');
         document.body.removeChild(ta);
-        showToast(`${t('font_name_copied')} — ${font.family}`);
+        showToast(`"${textToCopy}" ${t('font_name_copied')}`);
       }
     });
 
