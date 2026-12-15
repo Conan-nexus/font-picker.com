@@ -4,7 +4,7 @@
 
 const TRANSLATIONS = {
   en: {
-    site_title: "Font Picker — Free Online Font Picker & Fancy Text Generator",
+    site_title: "Font Picker Online — Browse 1000+ Fonts Free ✨ Copy & Paste",
     h1: "Font Picker — Free Online Font Picker & Fancy Text Generator",
     sub_title: "Free online font picker: browse, preview, and copy cool fancy text fonts. Convert any text into cursive, bold, fraktur, and more styles for Instagram, TikTok, and anywhere.",
     input_label: "Type your text here \u2014",
