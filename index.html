@@ -92,21 +92,60 @@
   }
   </script>
 
-  <!-- DefinedTerm Schema.org -->
+  <!-- DefinedTerm EN -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "DefinedTerm",
-    "@id": "https://font-picker.com#defined-term",
-    "name": [
-      {"@language": "en", "@value": "Font Picker"},
-      {"@language": "fr", "@value": "S\u00e9lecteur de polices"}
-    ],
+    "@id": "https://font-picker.com#defined-term-en",
+    "name": "Font Picker",
+    "description": "A font picker is a tool that lets you browse, preview, and select fonts for design projects.",
     "inDefinedTermSet": "https://font-picker.com",
-    "description": [
-      {"@language": "en", "@value": "A free online tool to browse, preview, and select fonts for your design projects."},
-      {"@language": "fr", "@value": "Un outil en ligne gratuit pour parcourir, pr\u00e9visualiser et s\u00e9lectionner des polices pour vos projets de design."}
-    ]
+    "termCode": "design-tool",
+    "category": {
+      "@type": "DefinedTermSet",
+      "name": "Design"
+    }
+  }
+  </script>
+
+  <!-- DefinedTerm FR -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "DefinedTerm",
+    "@id": "https://font-picker.com#defined-term-fr",
+    "name": "Sélecteur de Polices",
+    "description": "Un sélecteur de polices vous permet de parcourir, prévisualiser et choisir des polices pour vos projets.",
+    "inDefinedTermSet": "https://font-picker.com",
+    "termCode": "outil-design",
+    "category": {
+      "@type": "DefinedTermSet",
+      "name": "Design"
+    }
+  }
+  </script>
+
+  <!-- Organization -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": "https://font-picker.com#organization",
+    "name": "Conan Holding",
+    "url": "https://conan-nexus.com"
+  }
+  </script>
+
+  <!-- WebSite -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": "https://font-picker.com#website",
+    "url": "https://font-picker.com",
+    "name": "Font Picker — Google Fonts Browser",
+    "description": "Free online font picker. Browse and preview Google Fonts for your design projects."
   }
   </script>
 </head>
