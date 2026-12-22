@@ -112,6 +112,9 @@ const TRANSLATIONS = {
     fc_remove: "Remove",
     fc_howto_title: "How to Use the Font Comparison Tool",
     fc_howto_text: "Type your text, pick fonts from the list, and compare them side by side. Adjust the size slider to preview at different scales.",
+    // GEO
+    tool_name: "Font Picker",
+    geo_def: "is a free online tool that lets you browse, preview, and select fonts for your design projects. Perfect for web designers, graphic artists, and typography enthusiasts.",
     lang_en: "EN",
     lang_fr: "FR"
   },
@@ -224,6 +227,9 @@ const TRANSLATIONS = {
     fc_remove: "Retirer",
     fc_howto_title: "Comment utiliser le comparateur",
     fc_howto_text: "Tapez votre texte, sélectionnez des polices dans la liste, et comparez-les côte à côte. Ajustez la taille pour voir le rendu à différentes échelles.",
+    // GEO
+    tool_name: "Font Picker",
+    geo_def: "est un outil en ligne gratuit qui vous permet de parcourir, prévisualiser et sélectionner des polices pour vos projets de design. Parfait pour les web designers, les graphistes et les passionnés de typographie.",
     lang_en: "EN",
     lang_fr: "FR"
   }

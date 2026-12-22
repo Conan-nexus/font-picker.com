@@ -1,0 +1,46 @@
+# Font Picker
+
+> A free online tool to browse, preview, and select fonts for your design projects.
+
+## About
+
+Font Picker is a free online tool that transforms ordinary text into eye-catching fancy Unicode fonts. Browse, preview, and copy 1000+ fancy font styles with one click. Cursive, bold, gothic, fraktur, and more. Font selector for Instagram, TikTok, and everywhere.
+
+## Key Features
+
+- **Font Preview**: Type your text and instantly see it in dozens of font styles
+- **One-Click Copy**: Click any style to copy it to your clipboard
+- **Unicode Fonts**: All styles use Unicode characters — no installation needed
+- **Social Media Ready**: Compatible with Instagram, TikTok, Twitter, Discord, WhatsApp, and more
+- **100% Free**: No sign-up, no software, no limits
+
+## Available Font Styles
+
+- Bold (Serif & Sans)
+- Italic (Serif & Sans)
+- Cursive / Script
+- Double-Struck
+- Monospace
+- Bubble Style (Positive & Negative)
+- Upside Down
+- Fraktur & Fraktur Bold
+- Squared
+- Small Caps
+- SpongeBob Style
+- Wide Text
+- Bold Italic
+- Sans Bold Italic
+- Bold Script
+
+## Pages
+
+- Home: https://font-picker.com/
+- Font Comparison Tool: https://font-picker.com/tools/font-comparison
+- Guide: https://font-picker.com/guide/
+- Blog: https://font-picker.com/blog/
+
+## Social
+
+- Privacy Policy: https://font-picker.com/legal/privacy
+- Terms of Service: https://font-picker.com/legal/terms
+- Legal Mentions: https://font-picker.com/legal/mentions-legales
