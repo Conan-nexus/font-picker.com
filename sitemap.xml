@@ -2,28 +2,86 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://font-picker.com/</loc>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://font-picker.com/blog/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://font-picker.com/blog/blog-en-1</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://font-picker.com/blog/blog-en-2</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://font-picker.com/blog/blog-en-3</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://font-picker.com/blog/blog-fr-1</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://font-picker.com/blog/blog-fr-2</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://font-picker.com/blog/blog-fr-3</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://font-picker.com/guide/</loc>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://font-picker.com/guide/fr</loc>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-  <url><loc>https://font-picker.com/legal/privacy</loc><priority>0.3</priority></url>
-  <url><loc>https://font-picker.com/legal/terms</loc><priority>0.3</priority></url>
-  <url><loc>https://font-picker.com/legal/mentions-legales</loc><priority>0.3</priority></url>
-  <url><loc>https://font-picker.com/blog/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://font-picker.com/blog/blog-en-1</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://font-picker.com/blog/blog-en-2</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://font-picker.com/blog/blog-en-3</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://font-picker.com/blog/blog-fr-1</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://font-picker.com/blog/blog-fr-2</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://font-picker.com/blog/blog-fr-3</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://font-picker.com/tools/font-comparison</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url>
+    <loc>https://font-picker.com/legal/mentions-legales</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://font-picker.com/legal/privacy</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://font-picker.com/legal/terms</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://font-picker.com/tools/font-comparison/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
