@@ -1136,3 +1136,61 @@ footer .legal-links a:hover {
     grid-template-columns: 1fr;
   }
 }
+
+/* --- Content Pages (About, etc.) --- */
+.content-page {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 0 1.5rem;
+}
+.content-page h1 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+.content-page .page-subtitle {
+  color: var(--text-light);
+  font-size: 0.9rem;
+  margin-bottom: 2rem;
+}
+.content-page section {
+  margin-bottom: 2.5rem;
+}
+.content-page section h2 {
+  font-size: 1.4rem;
+  margin-bottom: 0.8rem;
+  color: var(--text);
+}
+.content-page section p {
+  margin-bottom: 1em;
+  line-height: 1.7;
+}
+.content-page section ul {
+  padding-left: 1.5rem;
+}
+.content-page section ul li {
+  margin-bottom: 0.5em;
+  line-height: 1.6;
+}
+
+/* --- Tools List --- */
+.tools-list {
+  list-style: none;
+  padding: 0;
+}
+.tools-list li {
+  padding: 6px 0;
+  border-bottom: 1px solid var(--border);
+}
+.tools-list li:last-child {
+  border-bottom: none;
+}
+.tools-list a {
+  font-weight: 600;
+}
+
+/* --- Last Updated --- */
+.last-updated {
+  font-size: 0.8rem;
+  color: var(--text-light);
+  margin-top: 4px;
+}

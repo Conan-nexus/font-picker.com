@@ -42,6 +42,7 @@ const TRANSLATIONS = {
     footer_privacy: "Privacy Policy",
     footer_terms: "Terms of Service",
     footer_copyright: "\u00A9 2026 Conan Holding. All rights reserved.",
+    footer_updated: "Last updated: December 23, 2026",
     footer_company: "Conan Holding \u2014 SIREN 978316909 \u2014 Parempuyre, France",
     footer_made_by: "Made with \u2764\ufe0f by Conan Holding",
     seo_description: "Free online font picker and generator. Convert your text into cool fancy fonts, cursive, bold, and more styles. Copy and paste on Instagram, TikTok, and anywhere.",
@@ -133,6 +134,7 @@ const TRANSLATIONS = {
     geo_def: "is a free online tool that lets you browse, preview, and select fonts for your design projects. Perfect for web designers, graphic artists, and typography enthusiasts.",
     lang_en: "EN",
     lang_fr: "FR",
+    about_link: "About",
     // Educational section
     edu_title: "How Font Picker Works — Understanding Unicode Fancy Text",
     edu_intro: "Have you ever wondered how Font Picker can transform your plain text into bold, cursive, or gothic styles without actually changing the font? The secret is Unicode, the universal standard for encoding text.",
@@ -250,6 +252,7 @@ const TRANSLATIONS = {
     footer_privacy: "Politique de Confidentialit\u00e9",
     footer_terms: "Conditions d'Utilisation",
     footer_copyright: "\u00A9 2026 Conan Holding. Tous droits r\u00e9serv\u00e9s.",
+    footer_updated: "Derni\u00e8re mise \u00e0 jour : 23 d\u00e9cembre 2026",
     footer_company: "Conan Holding \u2014 SIREN 978316909 \u2014 Parempuyre, France",
     footer_made_by: "Fabriqu\u00e9 avec \u2764\ufe0f par Conan Holding",
     seo_description: "G\u00e9n\u00e9rateur de polices en ligne gratuit. Convertissez votre texte en polices cool, cursives, grasses et plus encore. Copiez-collez sur Instagram, TikTok et partout.",
@@ -341,6 +344,7 @@ const TRANSLATIONS = {
     geo_def: "est un outil en ligne gratuit qui vous permet de parcourir, prévisualiser et sélectionner des polices pour vos projets de design. Parfait pour les web designers, les graphistes et les passionnés de typographie.",
     lang_en: "EN",
     lang_fr: "FR",
+    about_link: "À propos",
     // Educational section FR
     edu_title: "Comment Font Picker fonctionne — Comprendre le texte Unicode fantaisie",
     edu_intro: "Vous êtes-vous déjà demandé comment Font Picker peut transformer votre texte en styles gras, cursifs ou gothiques sans réellement changer la police ? Le secret est l'Unicode, le standard universel d'encodage de texte.",
